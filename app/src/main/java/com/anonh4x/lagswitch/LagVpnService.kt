@@ -187,7 +187,7 @@ class LagVpnService : VpnService() {
             .addDnsServer(DNS_V4)
             .addDnsServer(DNS_V6)
         val selectedPackages = getSharedPreferences(PREFS, MODE_PRIVATE)
-            .getStringSet(KEY_SELECTED_APPS, setOf(OXIDE_PACKAGE))
+            .getStringSet(KEY_SELECTED_APPS, FF_PACKAGES)
             ?.toSet()
             .orEmpty()
         // Keep the per-app VPN allow-list stable while the floating toggle is used.
