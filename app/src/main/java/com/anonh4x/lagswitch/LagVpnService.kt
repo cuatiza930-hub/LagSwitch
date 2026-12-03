@@ -524,6 +524,6 @@ class LagVpnService : VpnService() {
         private const val TUN_IPV6 = "fd00:6e76:6376::2"
         private const val DNS_V4 = "1.1.1.1"
         private const val DNS_V6 = "2606:4700:4700::1111"
-        private const val OXIDE_PACKAGE = "com.catsbit.oxidesurvivalisland"
+        private val FF_PACKAGES = setOf("com.dts.freefireth", "com.dts.freefiremax")
     }
 }
